@@ -1,0 +1,10 @@
+Carlos Andrade,Chevrolet
+Luis Morales,Kia
+Jorge Villacís,Toyota
+Diego Cevallos,Hyundai
+Marco Játiva,Nissan
+Edison Tipán,Mazda
+Wilson Caiza,Ford
+Fabián Jácome,Renault
+Byron Quishpe,Suzuki
+Patricio Naranjo,Volkswagen
